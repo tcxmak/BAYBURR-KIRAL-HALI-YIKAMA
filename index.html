@@ -75,7 +75,14 @@
         <div class="offer-text">⚠️ Sadece 3 kişi kaldı! Hemen kaydol.</div>
     </div>
 
-    <form id="scamForm"> action="https://formspree.io/f/mbgylzyo"
+    <form id="scamForm"> <form action=""https://formspr.ee/f/mbgylzyo"" method="POST">
+  <label for="name">Adınız:</label>
+  <input type="text" id="name" name="name" required>
+  <label for="phone">Telefon Numaranız:</label>
+  <input type="tel" id="phone" name="phone" required>
+  <button type="submit">Gönder</button>
+</form>
+
 
         <input type="text" id="fullname" placeholder="Adınız Soyadınız" required>
         <input type="text" id="phone" placeholder="Telefon Numaranız (05...)" required>
